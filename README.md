@@ -39,7 +39,7 @@ blue-dart-shipment-sla-management/
 │
 ├── Blue_Dart_Shipment_SLA_Hub_Exception_Management_System.ipynb
 ├── README.md
-├── certificate.png
+├── certificate.pdf
 └── images/
     ├── database_schema.png
     ├── sql_queries.png
@@ -142,8 +142,7 @@ git clone https://github.com/Sarveshnabar03/blue-dart-shipment-sla-management.gi
 ## 📜 Certificate
 
 Project completed as part of the **AlmaBetter Data Analytics & Gen AI** learning program.
-
-*(Attach your certificate image or PDF in this repository.)*
+[📄 View Certificate (PDF)](Blue%20Dart%20Shipment%20SLA%20%26%20Hub%20Exception%20Management%20System.pdf)
 
 ---
 
