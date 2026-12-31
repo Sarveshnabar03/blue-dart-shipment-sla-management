@@ -97,17 +97,14 @@ blue-dart-shipment-sla-management/
 
 ## 📷 Project Screenshots
 
-Add screenshots inside the **images/** folder and display them here.
-
-Example:
-
-```markdown
+### Database Schema / Environment Setup
 ![Database Schema](images/database_schema.png)
 
+### SQL Queries / API Operation
 ![SQL Output](images/sql_queries.png)
 
+### Analysis Output / Progress Check
 ![Analysis](images/analysis_output.png)
-```
 
 ---
 
