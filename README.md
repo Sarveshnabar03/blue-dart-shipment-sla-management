@@ -98,13 +98,13 @@ blue-dart-shipment-sla-management/
 ## 📷 Project Screenshots
 
 ### Database Schema / Environment Setup
-![Database Schema](images/database_schema.png)
+![Database Schema](images/database_schema)
 
 ### SQL Queries / API Operation
-![SQL Output](images/sql_queries.png)
+![SQL Output](images/sql_queries)
 
 ### Analysis Output / Progress Check
-![Analysis](images/analysis_output.png)
+![Analysis](images/analysis_output)
 
 ---
 
